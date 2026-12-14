@@ -1,9 +1,21 @@
+import ExploreBtn from "./components/ExploreBtn";
 
 export default function Home() {
   return (
     <section>
       <h1 className="text-center">The Hub for Every Dev <br /> Event You Can&apos;t Miss</h1>
       <p className="text-center mt-5">Hackthons, MeetUps and Confrences, All in one Place</p>
+
+      <ExploreBtn />
+      <div>
+        <h1>Featured Events</h1>
+
+        <ol> {[1, 2, 3, 4].map((event) => (
+          <li key={event}>Event {event} </li>
+        ))}
+        </ol>
+      </div>
+
     </section>
   );
 }
