@@ -7,15 +7,14 @@ export default function Home() {
       <p className="text-center mt-5">Hackthons, MeetUps and Confrences, All in one Place</p>
 
       <ExploreBtn />
-      <div>
-        <h1>Featured Events</h1>
+      <div className="mt-20 space-y-7">
+        <h3>Featured Events</h3>
 
-        <ol> {[1, 2, 3, 4].map((event) => (
+        <ol className="events"> {[1, 2, 3, 4].map((event) => (
           <li key={event}>Event {event} </li>
         ))}
         </ol>
       </div>
-
     </section>
   );
 }
